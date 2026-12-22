@@ -41,7 +41,7 @@ Identificar trabalhos acadêmicos com potencial de inovação e apoiar a prospec
 **Prof. Dr. Josemir Moura Maia**, professor e pesquisador da UEPB e coordenador de empreendedorismo da INOVATEC/UEPB.
 
 - Site: https://josemirmoura.com.br
-- Bio: https://bio.josemirmoura.com.br
+- Bio: https://bio.josemirmoura.com.br/
 - GitHub: https://github.com/josemirmoura
 
 ## Produção tecnológica e referência curricular
